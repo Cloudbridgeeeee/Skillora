@@ -1,0 +1,16 @@
+{
+  "name": "Skillora",
+  "short_name": "Skillora",
+  "description": "AI training software that turns approved operating procedures into role-specific lessons and practical simulations, identifies learning gaps from assessments, and answers staff questions with references to approved material.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf7f1",
+  "theme_color": "#fbf7f1",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
