@@ -4,8 +4,8 @@
   "description": "AI training software that turns approved operating procedures into role-specific lessons and practical simulations, identifies learning gaps from assessments, and answers staff questions with references to approved material.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#fbf7f1",
-  "theme_color": "#fbf7f1",
+  "background_color": "#f5f4ee",
+  "theme_color": "#f5f4ee",
   "icons": [
     {
       "src": "/favicon.svg",

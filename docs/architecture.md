@@ -1,4 +1,4 @@
-# Skillora — proposed AWS architecture
+# Skillora: proposed AWS architecture
 
 Skillora is designed on AWS so generated content is grounded in each organisation's approved documents, learner data stays private, and the platform scales to thousands of staff.
 
@@ -53,16 +53,16 @@ Stores learner progress, mastery estimates, trainer approvals and audit events w
 
 ## Principles
 
-- **Grounded, not invented** — Content and answers come only from approved material.
-- **Versioned sources** — Every lesson links to the document version it was built from.
-- **Learner data private** — Individual results are visible only to authorised trainers.
+- **Grounded, not invented**. Content and answers come only from approved material.
+- **Versioned sources**. Every lesson links to the document version it was built from.
+- **Learner data private**. Individual results are visible only to authorised trainers.
 
 ## Safeguards
 
-- **Trainers approve** — No lesson or simulation reaches staff until a trainer has reviewed and published it.
-- **Cited answers** — The assistant cites the approved section for every answer and declines when the material doesn't cover it.
-- **For learning, not discipline** — Mastery data supports training plans; it is not used for appraisal decisions without human review.
-- **Private by design** — Learner data is encrypted, access-controlled and isolated per organisation.
+- **Trainers approve**. No lesson or simulation reaches staff until a trainer has reviewed and published it.
+- **Cited answers**. The assistant cites the approved section for every answer and declines when the material doesn't cover it.
+- **For learning, not discipline**. Mastery data supports training plans; it is not used for appraisal decisions without human review.
+- **Private by design**. Learner data is encrypted, access-controlled and isolated per organisation.
 
 ## MVP scope
 
