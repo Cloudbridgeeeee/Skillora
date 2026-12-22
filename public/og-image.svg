@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <rect width="1200" height="630" fill="#f5f4ee"/>
+  <rect width="1200" height="630" fill="#fbf3e3"/>
   <rect x="770" y="0" width="430" height="630" fill="#2d4a22"/>
   <g transform="translate(80 78) scale(0.9)"><path d="M32 4l6 20 20 8-20 8-6 20-6-20-20-8 20-8z" fill="#2d4a22" /><circle cx="50" cy="14" r="5" fill="#f7b538" /></g>
-  <text x="152" y="122" font-family="Sora, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#121a11" letter-spacing="-1">Skillora</text>
-  <text x="80" y="270" font-family="Sora, Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" fill="#121a11" letter-spacing="-2">Turn operating</text>
-  <text x="80" y="338" font-family="Sora, Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" fill="#121a11" letter-spacing="-2">procedures into skills</text>
-  <text x="80" y="406" font-family="Sora, Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" fill="#121a11" letter-spacing="-2">your teams can</text>
-  <text x="80" y="474" font-family="Sora, Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" fill="#121a11" letter-spacing="-2">practise.</text>
+  <text x="152" y="122" font-family="Familjen Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#121a11" letter-spacing="-1">Skillora</text>
+  <text x="80" y="270" font-family="Familjen Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" fill="#121a11" letter-spacing="-2">Turn operating</text>
+  <text x="80" y="338" font-family="Familjen Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" fill="#121a11" letter-spacing="-2">procedures into skills</text>
+  <text x="80" y="406" font-family="Familjen Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" fill="#121a11" letter-spacing="-2">your teams can</text>
+  <text x="80" y="474" font-family="Familjen Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="56" font-weight="600" fill="#121a11" letter-spacing="-2">practise.</text>
   <rect x="80" y="512" width="160" height="6" rx="3" fill="#f7b538"/>
-  <g transform="translate(820 150) scale(3.2)"><path d="M32 4l6 20 20 8-20 8-6 20-6-20-20-8 20-8z" fill="#f7b538" /><circle cx="50" cy="14" r="5" fill="#f5f4ee" /></g>
-  <text x="820" y="420" font-family="Sora, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f5f4ee" fill-opacity=".85">Train teams around the</text>
-  <text x="820" y="454" font-family="Sora, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f5f4ee" fill-opacity=".85">work they do.</text>
+  <g transform="translate(820 150) scale(3.2)"><path d="M32 4l6 20 20 8-20 8-6 20-6-20-20-8 20-8z" fill="#f7b538" /><circle cx="50" cy="14" r="5" fill="#fbf3e3" /></g>
+  <text x="820" y="420" font-family="Familjen Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#fbf3e3" fill-opacity=".85">Train teams around the</text>
+  <text x="820" y="454" font-family="Familjen Grotesk, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#fbf3e3" fill-opacity=".85">work they do.</text>
 </svg>

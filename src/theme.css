@@ -1,23 +1,23 @@
 /* Brand tokens for Skillora. Forest green and marigold: steady, practical and encouraging.
    Generated from the theme in src/config/business.ts. */
 @theme {
-  --font-display: "Sora", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Familjen Grotesk", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-sans: "Sora", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #f5f4ee;
-  --color-surface: #fbfbf9;
-  --color-raised: #e5e5df;
+  --color-canvas: #fbf3e3;
+  --color-surface: #fdfaf4;
+  --color-raised: #ebe4d4;
   --color-ink: #121a11;
-  --color-soft: #52574f;
-  --color-faint: #8f928b;
+  --color-soft: #53574c;
+  --color-faint: #929184;
   --color-line: #121a11;
   --color-accent: #2d4a22;
   --color-accent2: #f7b538;
-  --color-accent3: #f6dfb0;
-  --color-mint: #dbded3;
+  --color-accent3: #fadea9;
+  --color-mint: #e0ddca;
   --color-deep: #203518;
-  --color-on-accent: #f5f4ee;
+  --color-on-accent: #fbf3e3;
   --color-good: #2f7d5b;
   --color-warn: #c98a1e;
   --color-bad: #c2412d;
@@ -29,6 +29,6 @@
 
 :root {
   color-scheme: light;
-  --display-weight: 600;
+  --display-weight: 700;
   --display-tracking: -0.035em;
 }
