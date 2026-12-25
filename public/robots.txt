@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /workspace
 
-Sitemap: https://skillora.site/sitemap.xml
+Sitemap: https://skillora.fun/sitemap.xml

@@ -10,7 +10,7 @@ Marketing website and interactive product demonstration for Skillora.
 - Founder: Ronke Aderibigbe (Founder & CEO)
 - Co-founder: Ifeoma Onyekachi (Co-founder & CTO)
 - Co-founder: Abdulrahman Usman (Co-founder, Organisational Development)
-- Contact: ronke@skillora.site
+- Contact: ronke@skillora.fun
 - Business model: Per-learner subscriptions
 
 ## Stack

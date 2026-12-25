@@ -3,8 +3,8 @@ import type { Business } from './types'
 export const business: Business = {
   slug: 'skillora',
   name: 'Skillora',
-  domain: 'skillora.site',
-  email: 'ronke@skillora.site',
+  domain: 'skillora.fun',
+  email: 'ronke@skillora.fun',
   tagline: 'Train teams around the work they do.',
   industries: ['AI', 'Workforce Development', 'Enterprise Learning'],
   description:
